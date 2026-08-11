@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeto Ascensão</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sidebar">
+<h2>Ascensão</h2>
+<button onclick="showTab('dashboard')">Dashboard</button>
+<button onclick="showTab('habitos')">Hábitos</button>
+</div>
+
+<div class="content">
+<section id="dashboard" class="tab">
+<h1>Dashboard</h1>
+<div class="card">Nível: <span id="nivel">1</span></div>
+<div class="card">XP: <span id="xp">0</span></div>
+<div class="card">Streak: <span id="streak">0</span></div>
+</section>
+
+<section id="habitos" class="tab" style="display:none">
+<h1>Hábitos</h1>
+<input id="habitInput" placeholder="Novo hábito">
+<button onclick="addHabit()">Adicionar</button>
+<ul id="habitList"></ul>
+</section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

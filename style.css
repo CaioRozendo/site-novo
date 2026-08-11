@@ -1,0 +1,7 @@
+
+body{margin:0;font-family:Arial;display:flex;background:#f5f5f5}
+.sidebar{width:220px;background:#111;color:#fff;height:100vh;padding:20px}
+.sidebar button{width:100%;margin:5px 0;padding:10px}
+.content{flex:1;padding:20px}
+.card{background:#fff;padding:15px;margin:10px 0;border-radius:8px}
+li{background:#fff;margin:8px 0;padding:10px;border-radius:8px}
